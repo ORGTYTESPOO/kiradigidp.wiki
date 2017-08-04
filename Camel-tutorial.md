@@ -9,4 +9,9 @@
 1. In Eclipse      
 * New/ Maven Project   
 * Next  
-* Add Archetype   
+* Add Archetype  
+  * Archetype Group Id : org.apache.camel.archetypes   
+  * Archetype Artifact id : camel-archetype-java   
+  * Archetype Version : 2.19.1 [https://mvnrepository.com/artifact/org.apache.camel/camel-core](https://mvnrepository.com/artifact/org.apache.camel/camel-core)   
+  * Repository URL: [leave empty]  
+*   
