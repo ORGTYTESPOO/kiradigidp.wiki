@@ -1,4 +1,4 @@
-Dependency:
+Maven dependency:
 
     <dependency>
         <groupId>org.apache.pdfbox</groupId>
